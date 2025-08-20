@@ -1,0 +1,119 @@
+/* Estilos para el formulario */
+form div {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #e8491d;
+    box-shadow: 0 0 5px rgba(232, 73, 29, 0.3);
+}
+
+/* Estilos para la página de confirmación */
+.confirmation-container {
+    width: 100%;
+}
+
+.confirmation-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+.data-summary {
+    margin: 25px 0;
+    padding: 20px;
+    background: #f9f9f9;
+    border-left: 4px solid #e8491d;
+    border-radius: 4px;
+}
+
+.data-item {
+    margin: 15px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 4px;
+    border: 1px solid #eeeeee;
+}
+
+.message-content {
+    margin-top: 10px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 4px;
+    border-left: 3px solid #35424a;
+    font-style: italic;
+}
+
+.actions {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.button_2 {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #35424a;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.button_2:hover {
+    background: #2c3840;
+}
+
+/* Estilos para validación */
+input:invalid, textarea:invalid {
+    border-color: #ff4444;
+}
+
+input:valid, textarea:valid {
+    border-color: #00C851;
+}
+
+/* Mejoras responsive */
+@media(max-width: 768px){
+    .confirmation-card {
+        padding: 20px;
+    }
+    
+    .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .button_1, .button_2 {
+        margin: 5px 0;
+        width: 100%;
+        text-align: center;
+    }
+}

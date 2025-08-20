@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="confirmation-container">
+    <h1 class="page-title">¡Mensaje Enviado!</h1>
+    
+    <div class="confirmation-card">
+        <h2>Gracias por contactarnos, {{ nombre }}!</h2>
+        
+        <div class="data-summary">
+            <h3>Resumen de tu mensaje:</h3>
+            
+            <div class="data-item">
+                <strong>Nombre:</strong> {{ nombre }}
+            </div>
+            
+            <div class="data-item">
+                <strong>Email:</strong> {{ email }}
+            </div>
+            
+            <div class="data-item">
+                <strong>Mensaje:</strong>
+                <div class="message-content">
+                    {{ mensaje }}
+                </div>
+            </div>
+        </div>
+        
+        <div class="actions">
+            <a href="{{ url_for('contacto') }}" class="button_1">Enviar otro mensaje</a>
+            <a href="{{ url_for('inicio') }}" class="button_2">Volver al inicio</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
